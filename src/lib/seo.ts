@@ -60,7 +60,7 @@ export function buildMetadata({
  */
 export const PAGE_MODIFIED: Record<string, string> = {
   "": "2026-10-23",
-  ia: "2026-10-23",
+  ia: "2026-12-14",
   servicios: "2026-10-23",
   "soporte-a-aerolineas": "2026-10-23",
   "productos/kivio-cms": "2026-10-23",

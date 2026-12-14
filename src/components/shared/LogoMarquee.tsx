@@ -7,6 +7,7 @@ const clientRoutes: Record<string, string> = {
   bidmax: routes.bidmax,
   merkko: routes.merkko,
   nutrir: routes.nutrir,
+  repares: `${routes.ai}#caso-repares`,
 };
 
 /* per-logo optical sizing (Nutrir's mark is stacked/vertical, FLYR's is wide) */
@@ -15,11 +16,12 @@ const logoSizes: Record<string, string> = {
   bidmax: "h-10 w-[150px]",
   merkko: "h-9 w-[150px]",
   nutrir: "h-16 w-[96px]",
+  repares: "h-8 w-[150px]",
 };
 
 /*
  * Marquee seam: the track animates -50%, so ONE unit must be wider than the
- * widest viewport (≈3840px). 5× the 4 clients ≈ 4.2k px per unit → no gaps.
+ * widest viewport (≈3840px). 5× the 5 clients ≈ 5.3k px per unit → no gaps.
  */
 const REPEATS = 5;
 const unit = Array.from({ length: REPEATS }).flatMap(() => clients);
@@ -57,6 +59,24 @@ export function LogoMarquee({ lang, title }: { lang: string; title: string }) {
                       fill
                       sizes="150px"
                       className="object-contain opacity-0 transition duration-300 group-hover:scale-[1.04] dark:group-hover:opacity-100"
+                    />
+                  </>
+                ) : c.href === "repares" ? (
+                  <>
+                    {/* navy wordmark on light, official white version on dark */}
+                    <Image
+                      src={c.color}
+                      alt={c.name}
+                      fill
+                      sizes="150px"
+                      className="object-contain transition duration-300 group-hover:scale-[1.04] dark:hidden"
+                    />
+                    <Image
+                      src={c.dark}
+                      alt={c.name}
+                      fill
+                      sizes="150px"
+                      className="hidden object-contain transition duration-300 group-hover:scale-[1.04] dark:block"
                     />
                   </>
                 ) : (

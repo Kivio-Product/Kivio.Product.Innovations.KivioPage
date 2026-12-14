@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { ArrowRight, Check, ChevronDown, ClipboardList, Database, FileCheck, GraduationCap, Layers, ShieldCheck, Users, Workflow } from "lucide-react";
 import { getDictionary, getLocale } from "@/i18n";
 import { pageMetadata } from "@/lib/page-seo";
@@ -223,6 +224,54 @@ export default async function AiPage({ params }: { params: Promise<{ lang: strin
               </SpotlightCard>
             ))}
           </Stagger>
+        </Container>
+      </Section>
+
+      <Section id="caso-repares" className="scroll-mt-24 border-t border-border">
+        <Container>
+          <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
+            <div>
+              <Image src="/images/clients/repares-color.png" alt="Repares" width={600} height={119} sizes="180px" className="mb-7 h-auto w-[180px] dark:hidden" />
+              <Image src="/images/clients/repares-dark.png" alt="Repares" width={600} height={120} sizes="180px" className="mb-7 hidden h-auto w-[180px] dark:block" />
+              <SectionHeading kicker={ai.caseStudy.kicker} title={ai.caseStudy.title} lead={ai.caseStudy.body} />
+              <ul className="mt-6 space-y-3">
+                {ai.caseStudy.points.map((point) => (
+                  <li key={point} className="flex gap-3 text-sm leading-relaxed text-fg">
+                    <Check size={18} className="mt-0.5 shrink-0 text-accent" aria-hidden />
+                    {point}
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <Image
+              src="/images/pages/repares-taller-areas.webp"
+              alt={ai.caseStudy.workshopAlt}
+              width={1200}
+              height={675}
+              sizes="(min-width: 1024px) 560px, 100vw"
+              className="w-full rounded-[25px] border border-border"
+            />
+          </div>
+
+          <h3 className="mt-14 text-xl font-semibold text-fg">{ai.caseStudy.quotesTitle}</h3>
+          <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            <figure className="relative aspect-[4/3] overflow-hidden rounded-[20px] border border-border sm:aspect-auto sm:min-h-[200px]">
+              <Image
+                src="/images/pages/repares-sesion-vivo.webp"
+                alt={ai.caseStudy.sessionAlt}
+                fill
+                sizes="(min-width: 1024px) 280px, (min-width: 640px) 50vw, 100vw"
+                className="object-cover"
+              />
+              <figcaption className="absolute inset-x-0 bottom-0 bg-linear-to-t from-black/85 to-transparent px-4 pb-3 pt-8 text-xs text-white">{ai.caseStudy.sessionCaption}</figcaption>
+            </figure>
+            {ai.caseStudy.quotes.map((quote) => (
+              <figure key={quote} className="flex flex-col justify-between gap-5 rounded-[20px] border border-border bg-surface p-6">
+                <blockquote className="text-sm leading-relaxed text-fg">“{quote}”</blockquote>
+                <figcaption className="text-xs text-muted">{ai.caseStudy.quoteBy}</figcaption>
+              </figure>
+            ))}
+          </div>
         </Container>
       </Section>
 

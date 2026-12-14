@@ -44,4 +44,5 @@ export const clients = [
   { name: "BidMax", href: "bidmax", dark: "/images/clients/bidmax-dark.png", color: "/images/clients/bidmax-color.png" },
   { name: "Merkko", href: "merkko", dark: "/images/clients/merkko-dark.png", color: "/images/clients/merkko-color.png" },
   { name: "Nutrir", href: "nutrir", dark: "/images/clients/nutrir-dark.png", color: "/images/clients/nutrir-color.png" },
+  { name: "Repares", href: "repares", dark: "/images/clients/repares-dark.png", color: "/images/clients/repares-color.png" },
 ] as const;
