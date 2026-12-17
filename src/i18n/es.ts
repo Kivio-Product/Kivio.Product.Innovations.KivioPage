@@ -829,8 +829,8 @@ export const es = {
         "Taller final con un caso práctico por área y skills reutilizables",
       ],
       workshopAlt: "Presentación del taller final de Repares: seis subsalas, cada una con un caso de un área de la empresa",
-      sessionAlt: "Facilitador de KIVIO durante una sesión virtual en vivo con Repares",
-      sessionCaption: "Sesión en vivo · Facilitador de KIVIO",
+      sessionAlt: "Facilitador presentando una introducción a la IA a un equipo de trabajo",
+      sessionCaption: "Formación práctica en IA para equipos",
       quotesTitle: "Lo que dijo el equipo",
       quotes: [
         "Muy buena la explicación, en palabras muy sencillas, y qué bueno que es teórico-práctico.",

@@ -789,8 +789,8 @@ export const en = {
         "A final workshop with one practical case per department and reusable skills",
       ],
       workshopAlt: "Slide from the final Repares workshop: six breakout rooms, each with a case from one department",
-      sessionAlt: "KIVIO facilitator during a live virtual session with Repares",
-      sessionCaption: "Live session · KIVIO facilitator",
+      sessionAlt: "Facilitator presenting an introduction to AI to a work team",
+      sessionCaption: "Hands-on AI training for teams",
       quotesTitle: "What the team said",
       quotes: [
         "A very good explanation, in very simple words, and it’s great that it is both theory and practice.",

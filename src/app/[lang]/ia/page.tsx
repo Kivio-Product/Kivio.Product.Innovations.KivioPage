@@ -257,11 +257,11 @@ export default async function AiPage({ params }: { params: Promise<{ lang: strin
           <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             <figure className="relative aspect-[4/3] overflow-hidden rounded-[20px] border border-border sm:aspect-auto sm:min-h-[200px]">
               <Image
-                src="/images/pages/repares-sesion-vivo.webp"
+                src="/images/pages/repares-sesion-equipo.webp"
                 alt={ai.caseStudy.sessionAlt}
                 fill
                 sizes="(min-width: 1024px) 280px, (min-width: 640px) 50vw, 100vw"
-                className="object-cover"
+                className="object-cover object-[40%_50%]"
               />
               <figcaption className="absolute inset-x-0 bottom-0 bg-linear-to-t from-black/85 to-transparent px-4 pb-3 pt-8 text-xs text-white">{ai.caseStudy.sessionCaption}</figcaption>
             </figure>
